@@ -52,7 +52,7 @@ A fully functional, high-performance, full-stack e-commerce platform built with 
 
 ## 1. Database (MongoDB Atlas)
 1. Go to [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) and create a free M0 cluster.
-2. Create a database user and whitelist IP `0.0.0.0/0`.
+2. Create a database user and whitelist IP.
 3. Copy the Connection String and set it as `MONGODB_URI` in your backend environment variables.
 
 ## 2. Backend Deployment (Render / Railway)
